@@ -1,0 +1,1 @@
+HikeHunter - aaplication for search & create hiking routes was created as a project for Django course by Czechitas [Python for websites](https://www.czechitas.cz/kurzy/python-pro-web-uvod-do-django).
